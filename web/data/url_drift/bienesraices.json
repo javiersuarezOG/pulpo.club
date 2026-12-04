@@ -2,7 +2,7 @@
   "source": "bienesraices",
   "drift_state": "unreachable",
   "reason": "http_status=404",
-  "probed_at": "2026-12-03T07:46:11.888521+00:00",
+  "probed_at": "2026-12-04T08:01:30.348657+00:00",
   "last_probe": {
     "probed_url": "https://secure.alterestate.com/api/v1/properties/sitemap/",
     "status_code": 404,
