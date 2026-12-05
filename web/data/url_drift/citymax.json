@@ -2,7 +2,7 @@
   "source": "citymax",
   "drift_state": "ok",
   "reason": "matches_baseline",
-  "probed_at": "2026-12-04T20:58:24.960456+00:00",
+  "probed_at": "2026-12-05T07:59:53.008033+00:00",
   "last_probe": {
     "probed_url": "https://www.citymax-sv.com",
     "status_code": 200,
@@ -17,6 +17,6 @@
     "final_url": "https://www.citymax-sv.com",
     "status_code": 200,
     "response_size_bytes": null,
-    "last_ok_at": "2026-12-04T20:58:24.960482+00:00"
+    "last_ok_at": "2026-12-05T07:59:53.008064+00:00"
   }
 }
