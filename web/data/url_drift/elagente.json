@@ -2,7 +2,7 @@
   "source": "elagente",
   "drift_state": "ok",
   "reason": "matches_baseline",
-  "probed_at": "2026-12-08T02:16:11.672625+00:00",
+  "probed_at": "2026-12-08T18:44:42.915705+00:00",
   "last_probe": {
     "probed_url": "https://www.elagenteinmobiliario.com",
     "status_code": 200,
@@ -17,6 +17,6 @@
     "final_url": "https://www.elagenteinmobiliario.com",
     "status_code": 200,
     "response_size_bytes": null,
-    "last_ok_at": "2026-12-08T02:16:11.672655+00:00"
+    "last_ok_at": "2026-12-08T18:44:42.915731+00:00"
   }
 }
