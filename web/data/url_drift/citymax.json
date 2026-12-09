@@ -2,13 +2,13 @@
   "source": "citymax",
   "drift_state": "ok",
   "reason": "matches_baseline",
-  "probed_at": "2026-12-08T18:44:39.827396+00:00",
+  "probed_at": "2026-12-09T11:39:44.980788+00:00",
   "last_probe": {
     "probed_url": "https://www.citymax-sv.com",
     "status_code": 200,
     "final_url": "https://www.citymax-sv.com",
     "response_size_bytes": null,
-    "duration_ms": 665,
+    "duration_ms": 255,
     "error": null
   },
   "baseline": {
@@ -17,6 +17,6 @@
     "final_url": "https://www.citymax-sv.com",
     "status_code": 200,
     "response_size_bytes": null,
-    "last_ok_at": "2026-12-08T18:44:39.827425+00:00"
+    "last_ok_at": "2026-12-09T11:39:44.980819+00:00"
   }
 }
