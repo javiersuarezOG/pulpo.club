@@ -2,13 +2,13 @@
   "source": "elagente",
   "drift_state": "ok",
   "reason": "matches_baseline",
-  "probed_at": "2026-12-10T03:18:25.907279+00:00",
+  "probed_at": "2026-12-10T23:03:44.923180+00:00",
   "last_probe": {
     "probed_url": "https://www.elagenteinmobiliario.com",
     "status_code": 200,
     "final_url": "https://www.elagenteinmobiliario.com",
     "response_size_bytes": null,
-    "duration_ms": 199,
+    "duration_ms": 358,
     "error": null
   },
   "baseline": {
@@ -17,6 +17,6 @@
     "final_url": "https://www.elagenteinmobiliario.com",
     "status_code": 200,
     "response_size_bytes": null,
-    "last_ok_at": "2026-12-10T03:18:25.907308+00:00"
+    "last_ok_at": "2026-12-10T23:03:44.923209+00:00"
   }
 }

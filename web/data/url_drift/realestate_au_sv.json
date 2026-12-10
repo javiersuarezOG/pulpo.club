@@ -2,13 +2,13 @@
   "source": "realestate_au_sv",
   "drift_state": "size_drift",
   "reason": "size 20 \u2192 1 (95.0% delta)",
-  "probed_at": "2026-12-10T03:18:28.551271+00:00",
+  "probed_at": "2026-12-10T23:03:48.133237+00:00",
   "last_probe": {
     "probed_url": "https://www.realestate.com.au/international/sv?searchtypes=rural+land",
     "status_code": 200,
     "final_url": "https://www.realestate.com.au/international/sv?searchtypes=rural+land",
     "response_size_bytes": 1,
-    "duration_ms": 1430,
+    "duration_ms": 2145,
     "error": null
   },
   "baseline": {
