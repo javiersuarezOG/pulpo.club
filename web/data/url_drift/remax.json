@@ -2,13 +2,13 @@
   "source": "remax",
   "drift_state": "ok",
   "reason": "matches_baseline",
-  "probed_at": "2026-12-10T23:03:49.901503+00:00",
+  "probed_at": "2026-12-11T15:21:31.156348+00:00",
   "last_probe": {
     "probed_url": "https://www.remax-elsalvador.com",
     "status_code": 200,
     "final_url": "https://www.remax-elsalvador.com",
     "response_size_bytes": null,
-    "duration_ms": 1220,
+    "duration_ms": 1289,
     "error": null
   },
   "baseline": {
@@ -17,6 +17,6 @@
     "final_url": "https://www.remax-elsalvador.com",
     "status_code": 200,
     "response_size_bytes": null,
-    "last_ok_at": "2026-12-10T23:03:49.901530+00:00"
+    "last_ok_at": "2026-12-11T15:21:31.156375+00:00"
   }
 }
