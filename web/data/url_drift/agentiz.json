@@ -2,13 +2,13 @@
   "source": "agentiz",
   "drift_state": "ok",
   "reason": "matches_baseline",
-  "probed_at": "2026-12-16T21:12:50.105472+00:00",
+  "probed_at": "2026-12-17T06:05:08.912041+00:00",
   "last_probe": {
     "probed_url": "https://sv.agentiz.com/en",
     "status_code": 200,
     "final_url": "https://sv.agentiz.com/en",
     "response_size_bytes": null,
-    "duration_ms": 1035,
+    "duration_ms": 950,
     "error": null
   },
   "baseline": {
@@ -17,6 +17,6 @@
     "final_url": "https://sv.agentiz.com/en",
     "status_code": 200,
     "response_size_bytes": null,
-    "last_ok_at": "2026-12-16T21:12:50.105507+00:00"
+    "last_ok_at": "2026-12-17T06:05:08.912063+00:00"
   }
 }
