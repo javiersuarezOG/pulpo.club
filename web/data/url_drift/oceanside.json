@@ -2,13 +2,13 @@
   "source": "oceanside",
   "drift_state": "ok",
   "reason": "matches_baseline",
-  "probed_at": "2026-12-17T22:14:12.572974+00:00",
+  "probed_at": "2026-12-18T05:35:41.016917+00:00",
   "last_probe": {
     "probed_url": "https://oceansideelsalvador.com/",
     "status_code": 200,
     "final_url": "https://oceansideelsalvador.com/",
     "response_size_bytes": null,
-    "duration_ms": 1831,
+    "duration_ms": 2175,
     "error": null
   },
   "baseline": {
@@ -17,6 +17,6 @@
     "final_url": "https://oceansideelsalvador.com/",
     "status_code": 200,
     "response_size_bytes": null,
-    "last_ok_at": "2026-12-17T22:14:12.573002+00:00"
+    "last_ok_at": "2026-12-18T05:35:41.016942+00:00"
   }
 }
