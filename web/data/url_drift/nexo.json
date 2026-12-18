@@ -2,13 +2,13 @@
   "source": "nexo",
   "drift_state": "ok",
   "reason": "matches_baseline",
-  "probed_at": "2026-12-18T12:59:06.400963+00:00",
+  "probed_at": "2026-12-18T22:09:54.495098+00:00",
   "last_probe": {
     "probed_url": "https://nexo.com.sv",
     "status_code": 200,
     "final_url": "https://nexo.com.sv",
     "response_size_bytes": null,
-    "duration_ms": 355,
+    "duration_ms": 374,
     "error": null
   },
   "baseline": {
@@ -17,6 +17,6 @@
     "final_url": "https://nexo.com.sv",
     "status_code": 200,
     "response_size_bytes": null,
-    "last_ok_at": "2026-12-18T12:59:06.400994+00:00"
+    "last_ok_at": "2026-12-18T22:09:54.495127+00:00"
   }
 }
