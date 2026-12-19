@@ -2,13 +2,13 @@
   "source": "goodlife",
   "drift_state": "unreachable",
   "reason": "http_status=429",
-  "probed_at": "2026-12-19T05:26:15.968840+00:00",
+  "probed_at": "2026-12-19T12:28:52.461008+00:00",
   "last_probe": {
     "probed_url": "https://goodlifeelsalvador.com/",
     "status_code": 429,
     "final_url": "https://goodlifeelsalvador.com/",
     "response_size_bytes": 10768,
-    "duration_ms": 125,
+    "duration_ms": 71,
     "error": null
   },
   "baseline": {
