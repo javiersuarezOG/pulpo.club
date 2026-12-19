@@ -2,13 +2,13 @@
   "source": "encuentra24",
   "drift_state": "unreachable",
   "reason": "http_status=403",
-  "probed_at": "2026-12-19T12:28:52.222319+00:00",
+  "probed_at": "2026-12-19T21:28:38.886799+00:00",
   "last_probe": {
     "probed_url": "https://www.encuentra24.com/el-salvador-es/bienes-raices",
     "status_code": 403,
     "final_url": "https://www.encuentra24.com/el-salvador-es/bienes-raices",
     "response_size_bytes": null,
-    "duration_ms": 62,
+    "duration_ms": 45,
     "error": null
   },
   "baseline": {
