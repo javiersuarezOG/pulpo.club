@@ -2,13 +2,13 @@
   "source": "realtyelsalvador",
   "drift_state": "ok",
   "reason": "matches_baseline",
-  "probed_at": "2026-12-20T21:45:10.645192+00:00",
+  "probed_at": "2026-12-21T05:53:16.127175+00:00",
   "last_probe": {
     "probed_url": "https://realtyelsalvador.com",
     "status_code": 200,
     "final_url": "https://realtyelsalvador.com",
     "response_size_bytes": null,
-    "duration_ms": 576,
+    "duration_ms": 428,
     "error": null
   },
   "baseline": {
@@ -17,6 +17,6 @@
     "final_url": "https://realtyelsalvador.com",
     "status_code": 200,
     "response_size_bytes": null,
-    "last_ok_at": "2026-12-20T21:45:10.645224+00:00"
+    "last_ok_at": "2026-12-21T05:53:16.127203+00:00"
   }
 }
