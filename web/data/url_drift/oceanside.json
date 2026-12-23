@@ -2,7 +2,7 @@
   "source": "oceanside",
   "drift_state": "ok",
   "reason": "matches_baseline",
-  "probed_at": "2026-12-23T14:01:36.547778+00:00",
+  "probed_at": "2026-12-23T23:12:44.386479+00:00",
   "last_probe": {
     "probed_url": "https://oceansideelsalvador.com/",
     "status_code": 200,
@@ -17,6 +17,6 @@
     "final_url": "https://oceansideelsalvador.com/",
     "status_code": 200,
     "response_size_bytes": null,
-    "last_ok_at": "2026-12-23T14:01:36.547801+00:00"
+    "last_ok_at": "2026-12-23T23:12:44.386495+00:00"
   }
 }
