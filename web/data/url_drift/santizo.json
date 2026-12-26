@@ -1,15 +1,15 @@
 {
   "source": "santizo",
-  "drift_state": "unreachable",
-  "reason": "http_error: ConnectTimeout: _ssl.c:994: The handshake operation timed out",
-  "probed_at": "2026-12-26T06:11:24.978986+00:00",
+  "drift_state": "redirect_drift",
+  "reason": "final_url 'https://santizorealestate.com/s/ventas' \u2192 'https://santizorealestate.com/propiedades?op=venta'",
+  "probed_at": "2026-12-26T13:25:07.437760+00:00",
   "last_probe": {
     "probed_url": "https://santizorealestate.com/s/ventas",
-    "status_code": null,
-    "final_url": null,
+    "status_code": 200,
+    "final_url": "https://santizorealestate.com/propiedades?op=venta",
     "response_size_bytes": null,
-    "duration_ms": 13238,
-    "error": "ConnectTimeout: _ssl.c:994: The handshake operation timed out"
+    "duration_ms": 773,
+    "error": null
   },
   "baseline": {
     "source": "santizo",
