@@ -2,13 +2,13 @@
   "source": "century21",
   "drift_state": "ok",
   "reason": "matches_baseline",
-  "probed_at": "2026-12-29T07:22:23.971603+00:00",
+  "probed_at": "2026-12-29T20:07:56.309779+00:00",
   "last_probe": {
     "probed_url": "https://www.century21elsalvador.com",
     "status_code": 200,
     "final_url": "https://www.century21elsalvador.com",
     "response_size_bytes": null,
-    "duration_ms": 467,
+    "duration_ms": 551,
     "error": null
   },
   "baseline": {
@@ -17,6 +17,6 @@
     "final_url": "https://www.century21elsalvador.com",
     "status_code": 200,
     "response_size_bytes": null,
-    "last_ok_at": "2026-12-29T07:22:23.971633+00:00"
+    "last_ok_at": "2026-12-29T20:07:56.309811+00:00"
   }
 }
