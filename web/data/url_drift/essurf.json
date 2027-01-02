@@ -2,13 +2,13 @@
   "source": "essurf",
   "drift_state": "ok",
   "reason": "matches_baseline",
-  "probed_at": "2027-01-01T20:00:35.460564+00:00",
+  "probed_at": "2027-01-02T06:43:24.891748+00:00",
   "last_probe": {
     "probed_url": "https://elsalvadorsurfrealestate.com",
     "status_code": 200,
     "final_url": "https://elsalvadorsurfrealestate.com",
     "response_size_bytes": null,
-    "duration_ms": 286,
+    "duration_ms": 262,
     "error": null
   },
   "baseline": {
@@ -17,6 +17,6 @@
     "final_url": "https://elsalvadorsurfrealestate.com",
     "status_code": 200,
     "response_size_bytes": null,
-    "last_ok_at": "2027-01-01T20:00:35.460594+00:00"
+    "last_ok_at": "2027-01-02T06:43:24.891770+00:00"
   }
 }
